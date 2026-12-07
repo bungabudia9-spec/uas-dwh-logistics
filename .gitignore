@@ -1,0 +1,17 @@
+# Credentials & Secrets
+*.json
+service-account*.json
+.env
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Local raw data dumps (avoid pushing large CSV/Parquet files to Git)
+*.csv
+*.parquet
+data/
+raw/
